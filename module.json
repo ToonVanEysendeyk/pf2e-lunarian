@@ -1,0 +1,147 @@
+{
+  "id": "pf2e-lunarian",
+  "title": "PF2E Lunarian",
+  "version": "1.0.0",
+  "compatibility": {
+    "minimum": "13",
+    "verified": "14"
+  },
+  "description": "<p>The Foundry VTT Module for the PF2E system that includes all content for the Lunarian third party ancestry.</p>",
+  "authors": [
+    {
+      "name": "H3llycat",
+      "email": "h3llycats@gmail.com",
+      "discord": "h3llycat",
+      "flags": {}
+    }
+  ],
+  "relationships": {
+        "systems": [
+            {
+                "id": "pf2e",
+                "type": "system",
+                "manifest": "https://github.com/foundryvtt/pf2e/releases/latest/download/system.json",
+                "compatibility": {
+                    "minimum": "7.12.2"
+               }
+            }
+        ]
+    },
+    "url": "https://github.com/toonvaneysendeyk/pf2e-lunarian",
+    "manifest": "https://raw.githubusercontent.com/toonvaneysendeyk/pf2e-lunarian/main/module.json",
+    "download": "https://github.com/toonvaneysendeyk/pf2e-lunarian/archive/refs/heads/main.zip",
+  "packs": [
+    {
+      "name": "lunarian-ancestry",
+      "label": "Lunarian Ancestry",
+      "path": "packs/lunarian-ancestry",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "lunarian-heritage",
+      "label": "Lunarian Heritage",
+      "path": "packs/lunarian-heritage",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "lunarian-feats",
+      "label": "Lunarian Feats",
+      "path": "packs/lunarian-feats",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "lunarian-effects",
+      "label": "Lunarian Effects",
+      "path": "packs/lunarian-effects",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "lunarian-items",
+      "label": "Lunarian Items",
+      "path": "packs/lunarian-items",
+      "type": "Item",
+      "system": "pf2e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "name": "lunarian-vehicles",
+      "label": "Lunarian Vehicles",
+      "path": "packs/lunarian-vehicles",
+      "type": "Actor",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "pf2e"
+    }
+  ],
+  "packFolders": [
+    {
+      "name": "Lunarian",
+      "sorting": "m",
+      "packs": [
+        "lunarian-ancestry",
+        "lunarian-heritage",
+        "lunarian-feats",
+        "lunarian-items",
+		"lunarian-vehicles",
+        "lunarian-effects"
+      ],
+      "color": null,
+      "folders": []
+    }
+  ],
+  "flags": {
+    "lunarian": {
+      "pf2e-homebrew": {
+        "creatureTraits": {
+          "lunarian": {
+            "label": "Lunarian",
+            "description": "A Rabbit-like ancestry that lives on the moon."
+          }
+        },
+        "featTraits": {
+          "lunarian": {
+            "label": "Lunarian",
+            "description": "A Rabbit-like ancestry that lives on the moon."
+          }
+        },
+        "languages": {
+          "lunarian": {
+            "label": "Lunarian",
+            "description": "The language spoken by Lunarians."
+          }
+        },
+        "weaponTraits": {
+          "lunarian": {
+            "label": "Lunarian",
+            "description": "A Rabbit-like ancestry that lives on the moon."
+          }
+        }
+      }
+    }
+  }
+}

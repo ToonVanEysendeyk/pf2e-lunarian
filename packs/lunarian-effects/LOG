@@ -1,0 +1,8 @@
+2026/04/03-11:11:30.686 4a3c Recovering log #90
+2026/04/03-11:11:30.696 4a3c Delete type=0 #90
+2026/04/03-11:11:30.696 4a3c Delete type=3 #88
+2026/04/03-13:14:16.931 4050 Level-0 table #95: started
+2026/04/03-13:14:16.931 4050 Level-0 table #95: 0 bytes OK
+2026/04/03-13:14:16.936 4050 Delete type=0 #93
+2026/04/03-13:14:16.945 4050 Manual compaction at level-0 from '!items!RtOMAyA7czoTSNRA' @ 72057594037927935 : 1 .. '!items!rVgElz06erxuj6RS' @ 0 : 0; will stop at (end)
+2026/04/03-13:14:16.945 4050 Manual compaction at level-1 from '!items!RtOMAyA7czoTSNRA' @ 72057594037927935 : 1 .. '!items!rVgElz06erxuj6RS' @ 0 : 0; will stop at (end)

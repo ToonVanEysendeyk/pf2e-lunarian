@@ -1,0 +1,8 @@
+2026/03/22-11:02:22.206 47f4 Recovering log #86
+2026/03/22-11:02:22.216 47f4 Delete type=0 #86
+2026/03/22-11:02:22.216 47f4 Delete type=3 #84
+2026/03/22-11:06:29.119 2aac Level-0 table #91: started
+2026/03/22-11:06:29.119 2aac Level-0 table #91: 0 bytes OK
+2026/03/22-11:06:29.124 2aac Delete type=0 #89
+2026/03/22-11:06:29.132 2aac Manual compaction at level-0 from '!items!FvlPIiZ5WrwKZXSa' @ 72057594037927935 : 1 .. '!items!dcLuy2dQxbzhATxy' @ 0 : 0; will stop at (end)
+2026/03/22-11:06:29.132 2aac Manual compaction at level-1 from '!items!FvlPIiZ5WrwKZXSa' @ 72057594037927935 : 1 .. '!items!dcLuy2dQxbzhATxy' @ 0 : 0; will stop at (end)

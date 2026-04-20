@@ -1,0 +1,8 @@
+2026/04/03-11:11:30.718 7dc Recovering log #72
+2026/04/03-11:11:30.728 7dc Delete type=0 #72
+2026/04/03-11:11:30.728 7dc Delete type=3 #70
+2026/04/03-13:14:16.966 4050 Level-0 table #77: started
+2026/04/03-13:14:16.966 4050 Level-0 table #77: 0 bytes OK
+2026/04/03-13:14:16.970 4050 Delete type=0 #75
+2026/04/03-13:14:16.970 4050 Manual compaction at level-0 from '!items!9ROLQL7f1n9SvO49' @ 72057594037927935 : 1 .. '!items!dVUlbdMCeDivCr2V' @ 0 : 0; will stop at (end)
+2026/04/03-13:14:16.970 4050 Manual compaction at level-1 from '!items!9ROLQL7f1n9SvO49' @ 72057594037927935 : 1 .. '!items!dVUlbdMCeDivCr2V' @ 0 : 0; will stop at (end)
