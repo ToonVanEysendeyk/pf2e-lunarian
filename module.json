@@ -1,9 +1,9 @@
 {
   "id": "pf2e-lunarian",
-  "title": "PF2E Lunarian",
-  "version": "1.0.0",
+  "title": "Lunarian",
+  "version": "1.1.0",
   "compatibility": {
-    "minimum": "13",
+    "minimum": "14",
     "verified": "14"
   },
   "description": "<p>The Foundry VTT Module for the PF2E system that includes all content for the Lunarian third party ancestry.</p>",
@@ -15,21 +15,6 @@
       "flags": {}
     }
   ],
-  "relationships": {
-        "systems": [
-            {
-                "id": "pf2e",
-                "type": "system",
-                "manifest": "https://github.com/foundryvtt/pf2e/releases/latest/download/system.json",
-                "compatibility": {
-                    "minimum": "7.12.2"
-               }
-            }
-        ]
-    },
-    "url": "https://github.com/toonvaneysendeyk/pf2e-lunarian",
-    "manifest": "https://raw.githubusercontent.com/toonvaneysendeyk/pf2e-lunarian/main/module.json",
-    "download": "https://github.com/toonvaneysendeyk/pf2e-lunarian/archive/refs/heads/main.zip",
   "packs": [
     {
       "name": "lunarian-ancestry",
@@ -40,7 +25,8 @@
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
-      }
+      },
+      "flags": {}
     },
     {
       "name": "lunarian-heritage",
@@ -51,7 +37,8 @@
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
-      }
+      },
+      "flags": {}
     },
     {
       "name": "lunarian-feats",
@@ -62,7 +49,8 @@
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
-      }
+      },
+      "flags": {}
     },
     {
       "name": "lunarian-effects",
@@ -73,7 +61,8 @@
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
-      }
+      },
+      "flags": {}
     },
     {
       "name": "lunarian-items",
@@ -84,7 +73,8 @@
       "ownership": {
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
-      }
+      },
+      "flags": {}
     },
     {
       "name": "lunarian-vehicles",
@@ -95,7 +85,8 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       },
-      "system": "pf2e"
+      "system": "pf2e",
+      "flags": {}
     }
   ],
   "packFolders": [
@@ -107,7 +98,7 @@
         "lunarian-heritage",
         "lunarian-feats",
         "lunarian-items",
-		    "lunarian-vehicles",
+        "lunarian-vehicles",
         "lunarian-effects"
       ],
       "color": null,
@@ -115,7 +106,7 @@
     }
   ],
   "flags": {
-    "lunarian": {
+    "pf2e-lunarian": {
       "pf2e-homebrew": {
         "creatureTraits": {
           "lunarian": {
@@ -143,5 +134,20 @@
         }
       }
     }
-  }
+  },
+    "relationships": {
+        "systems": [
+            {
+                "id": "pf2e",
+                "type": "system",
+                "manifest": "https://github.com/foundryvtt/pf2e/releases/latest/download/system.json",
+                "compatibility": {
+                    "minimum": "8.7.2"
+                }
+            }
+        ]
+    },
+  "url": "https://www.pathfinderinfinite.com/en/product/565459/lunarian",
+  "manifest": "https://github.com/ToonVanEysendeyk/pf2e-lunarian/blob/main/module.json",
+  "download": "https://github.com/ToonVanEysendeyk/pf2e-lunarian/archive/refs/heads/main.zip"
 }
