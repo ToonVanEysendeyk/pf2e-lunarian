@@ -148,6 +148,6 @@
         ]
     },
   "url": "https://www.pathfinderinfinite.com/en/product/565459/lunarian",
-  "manifest": "https://github.com/ToonVanEysendeyk/pf2e-lunarian/blob/main/module.json",
+  "manifest": "https://raw.githubusercontent.com/ToonVanEysendeyk/pf2e-lunarian/refs/heads/main/module.json",
   "download": "https://github.com/ToonVanEysendeyk/pf2e-lunarian/archive/refs/heads/main.zip"
 }
